@@ -1,0 +1,4 @@
+dash==2.18.2
+pymongo>=4,<5
+pandas>=1.5,<3
+plotly>=5,<6
